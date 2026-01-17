@@ -2,7 +2,7 @@ class User{
   final String id;
   final String name;
   final String avatar;
-  final int age;
+  final String age;
   final String birthday;
   final String city;
 
@@ -20,7 +20,7 @@ class User{
       id: json['id'],
       name: json['name'],
       avatar: json['avatar'],
-      age: json['age'],
+      age: json['age'].toString(),
       birthday: json['birthday'],
       city: json['city'],
     );
