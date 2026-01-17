@@ -1,0 +1,28 @@
+class User{
+  final String id;
+  final String name;
+  final String avatar;
+  final int age;
+  final String birthday;
+  final String city;
+
+  User({
+    required this.id,
+    required this.name,
+    required this.avatar,
+    required this.age,
+    required this.birthday,
+    required this.city,
+});
+
+  factory User.fromJson(Map<String, dynamic> json){
+    return User(
+      id: json['id'],
+      name: json['name'],
+      avatar: json['avatar'],
+      age: json['age'],
+      birthday: json['birthday'],
+      city: json['city'],
+    );
+  }
+}
